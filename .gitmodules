@@ -1,6 +1,0 @@
-[submodule "backend"]
-	path = backend
-	url = https://github.com/samiali12/talent-bridge-server.git
-[submodule "frontend"]
-	path = frontend
-	url = https://github.com/samiali12/talent-bridge-client.git
